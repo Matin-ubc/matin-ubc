@@ -10,6 +10,14 @@ I enjoy building projects that combine programming, data, and practical problem-
 
 ## 🚀 Projects
 
+### 🏋️ Gym Workout Manager
+
+**TypeScript · HTML · CSS · REST API**
+
+A full-stack web application for managing exercises, calculating workout volume, and tracking workouts with automatic JSON data persistence.
+
+→ [View Project](https://github.com/Matin-ubc/Gym-Workout-Manager)
+
 ### 🍔 Food Detector
 
 **PyTorch · Python · Deep Learning**
